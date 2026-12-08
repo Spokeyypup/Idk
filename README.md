@@ -1,5 +1,7 @@
 <p align="center"
+
 <img width="35" height="35" alt="Untitled333_20261207195547" src="https://github.com/user-attachments/assets/274e77ff-9b6c-429e-af26-95393ff57f8b" />
+
 <sub>[atabook](https://maowwie.atabook.org/)  ˚     𓏵 [straw](https://maowog.straw.page/)
 
   
